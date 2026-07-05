@@ -1,0 +1,133 @@
+# 🍲 MamaPutOnline
+
+MamaPutOnline is a responsive landing page that promotes authentic Nigerian cooked meals and allows customers to browse local delicacies and food services online.
+
+The website showcases popular Nigerian dishes, catering services, home delivery options, and customer support in a modern, user-friendly interface.
+
+---
+
+## Project Overview
+
+The project was developed as a Front-End Web Development project using HTML5, CSS3, and JavaScript.
+
+The website focuses on creating an attractive online presence for a Nigerian food business while demonstrating responsive web design principles.
+
+---
+
+## Features
+
+- Responsive Navigation Bar
+- Sticky Header
+- Mobile Hamburger Menu
+- Desktop & Mobile Search Bar
+- Hero Section with Call-to-Action
+- Product Categories
+- Dropdown Navigation Menu
+- Food Gallery
+- Services Section
+- Customer Support Section
+- Contact Information
+- Responsive Footer
+- Smooth Hover Animations
+- Font Awesome Icons
+- Mobile, Tablet and Desktop Responsive Design
+
+---
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- Font Awesome 7
+- Responsive Web Design
+- Flexbox
+- CSS Grid
+- Media Queries
+
+---
+
+## Folder Structure
+
+```
+MamaPutOnline/
+│
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+│
+└── images/
+    ├── mamaput hero8.png
+    ├── product images
+    └── other assets
+```
+
+---
+
+## Responsive Design
+
+The website supports:
+
+- Mobile Devices
+- Tablets
+- Desktop Computers
+
+---
+
+## Website Sections
+
+- Header
+- Navigation Menu
+- Hero Section
+- Products
+- Services
+- Customer Support
+- Contact
+- Footer
+
+---
+
+## Accessibility
+
+The project incorporates:
+
+- Semantic HTML
+- Responsive Layout
+- Readable Typography
+- Accessible Navigation
+- Font Awesome Icons
+- Mobile-Friendly Interface
+
+---
+
+## Future Improvements
+
+- User Authentication
+- Shopping Cart
+- Online Payment Integration
+- Food Search Functionality
+- Product Filtering
+- Customer Reviews
+- Order Tracking
+- Backend Integration
+- Database Support
+- Admin Dashboard
+
+---
+
+## Author
+
+**Name:** Alpheus Nwani
+
+Circle Leader
+
+Tech Academy Front-End Development Project
+
+---
+
+## License
+
+This project was developed strictly for educational purposes.
+
+© 2026 MamaPutOnline. All Rights Reserved.

@@ -1,0 +1,193 @@
+ENSG AI CLASS 
+
+Assignment 1 - Landing Page for MamaPutOnline
+
+I am new to coding and i want you act as a senior developer to build a landing page of an online take-away Nigerian cooked meal restaurant called MamaPutOnline. Let the landing page be a mix of the landing page of chowdeck and behtafood. The landing page should have the following sections:
+
+i. A menu section.
+ii. A hero section
+iii. Main section
+iv. Footer
+
+                  MENU SECTION
+
+prompt- 1  Create Logo
+
+-Create a conspiscious logo  for the online restaurant called MamaPutOnline on the top left hand side of the menu bar.
+- i would need a good logo instead with plate and spoon
+
+-Let the logo be rounded and let there be a space between the logo and the edges of the screen.
+-Make the logo to be in the same level with other menu items.
+-The menu bar has a dark blue colour background, so use a good colour combination for the logo.
+
+Prompt-2  Navigation menu
+
+Create a navigation menu for the MamaPutOnline with the following menu items:
+* Products
+* Services
+* Customer Service
+* Contact Us
+-Each of the menu items should display a dropdown when clicked/hovered.
+-Also add a professional hover effects on the menu items.
+-place the menu items horizontaly at the center of the menu bar.
+-On mobile, let the menu items be hidden and only appear in a stacked form with a noticeable gab in between when the mobile hamburger is clicked/hovered
+
+Prompt-3  Create a search window
+-create a professional search box with  at the top left of the landing page all in the same level with the logo and the menu items. 
+-Make the search box rounded and with a good placeholder. 
+-let the background of the placeholder be white/grey
+-place a border around the search box
+-place a search icon inside the search box
+-On mobile, let a hamburger take the position of the search box while the search box move down as it is in the jumia nigeria landing page on mobile.
+
+-let the logo, menu items and search box share the menu section equally
+
+
+     Prompt-4       HERO SECTION
+
+-create a hero section of MamaPutOnline that occupies about 35% height and 100% width of the landing page.
+-partition the hero section vertically into two.
+-One side of the partition should have a steaming, deliciously-cooked Nigerian dish/soup.
+-Use a good aspect ratio.
+-Also use good images with good pixel for clearity.
+-use a good background colour on the hero that will blend well with the menu background colour.
+-The second partition of the hero section should have boldly-written words in large prints.
+-This words should be an invitation telling people not to miss the opportunity of buying from our online store.
+-The hero text should multilingual as it is in the hero section of chowdeck.com.
+The text should be appearing one after the other in transition of 3seconds.
+-The invitation text should first with English, after 3section, Igbo, Hausa, Yoruba, Pigin
+-Let the text be bold with good colour that will match what we have
+-Let everything including the keyframes be in vanilla
+-please ensure that the hero image is a picture of steaming cooked Nigerian meal
+-let the hero section also have trust and promo text 
+-use mobile first design.
+-let the IDE be vscode
+-Use vanilla, external  Js.
+-Add comments where necessary 
+-let the hero not be occupied with too much write ups
+
+
+      MAIN SECTION
+
+Prompt -5 — Create Sidebar Navigation
+Create a vertical sidebar navigation panel on the left hand side of the landing page below the navigation bar. 
+The sidebar should contain clickable stacked links.
+
+-Add the following clickable navigation links inside the sidebar:
+
+- Common Nigerian Delicacies
+- Igbo Delicacies
+- Hausa Delicacies
+- Yoruba Delicacies
+- Calabar Delicacies
+
+-The links should vertically stacked with equal spacing.
+
+-Make each sidebar link scroll smoothly to its corresponding product row section in the main body of the landing page when clicked.
+
+-Style the sidebar using any background color that will suit the colour we already have 
+-Add hover effects on the links. 
+-Add rounded edges, spacing, and icons beside each category link. 
+Ensure the sidebar remains responsive on smaller screens.
+
+
+
+Prompt-6 — Product Cards 
+Inside each product row, add 5 responsive product cards. Each product card should contain:
+- Product image
+- Product name
+- Product price
+- Quantity
+- “Add to Cart” button
+
+Prompt-7 - Common Nigerian Delicacies Row
+Create a product row for Common Nigerian Delicacies containing:
+- Jollof rice
+- Fried rice
+- Fried chicken
+- porridge yam
+- porridge beans
+- Moi-moi
+- Egusi soup
+- Fried Plantain
+- Boiled Yam and Egg Sauce
+- Kpomo
+- White Rice and Stew
+- Boli (Roasted Plantain)
+- Spaghetti Jollof
+- Yam Porridge
+- Beans Porridge
+
+Prompt- 8 — Igbo Delicacies row
+Create an Igbo Delicacies product row containing:
+- Okpa
+- abacha (African Salad)
+- Achicha
+- Nkwobi
+- Ofe Nsala (White Soup)
+- Utazi Soup
+- Oha (Ora) Soup
+- Ofe Owerri
+- Okazi Soup
+- Ofe Onugbu (Bitter Leaf Soup)
+
+
+
+
+Prompt-9  — Hausa Delicacies row
+Create Hausa Delicacies product row containing:
+- Tuwo Dawa
+- Danwake
+- Masa
+- Tuwo Shinkafa
+- Dambu Nama
+- Waina
+- Miyan Kubewa
+- Tuwo Masara
+- Suya
+- kosai
+
+
+Prompt 10 — Yoruba Delicacies Row
+Create a Sample Yoruba Delicacies row containing:
+- Amala
+- Ewedu Soup
+- Ayamase (Designer Stew)
+- Gbegiri Soup
+- Dodo Ikire
+- Buka Stew
+- Ikokore
+- Adalu (Beans and Corn)
+- Ila Alasepo (Okra Soup)
+- Obe Ata
+
+
+
+
+Prompt 11 — Calabar Delicacies row
+Create a Sample Calabar Delicacies row containing:
+
+- Afang Soup
+- Periwinkle Soup
+- Edikang Ikong Soup
+- Ekpang Nkukwo
+- Seafood Okra Soup
+- Editan Soup
+- Afia Efere (White Soup)
+- Atama Soup
+- Banga Soup
+- Snail Soup
+
+
+-Each row should contain at least 10 different delicacies.
+
+Prompt 12 — Product Card Styling
+-Style all product cards with soft shadows, rounded corners, hover animations, spacing, and modern responsive grid layouts. 
+-Use a very attractive colors with high pixel quality for the product images while maintaining a professional ecommerce appearance.
+-the IDE to use is Vscode.
+use vanilla css
+
+
+
+              
+

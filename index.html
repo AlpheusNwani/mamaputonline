@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_blank">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MamaPutOnline - Nigerian Cooked Meals</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+    <!-- ============================================
+         MENU SECTION - STICKY NAVIGATION BAR
+    =============================================== -->
+    <header>
+
+<nav class="menu-bar">
+
+        <!-- PROMPT-1: LOGO (Left) -->
+         
+        <div class="logo-container">
+            <div class="logo-icon">
+                <i class="fas fa-utensils"></i>
+            </div>
+            <div class="logo-text">
+                <span class="brand-name">Mama<span class="put">Put</span>Online</span>
+                <span class="brand-tagline">Taste <span class="of">of</span> Nigeria</span>
+            </div>
+        </div>
+
+        <!-- PROMPT-2: NAVIGATION MENU (Center) -->
+        <ul class="nav-menu" id="navMenu">
+            <li class="nav-item">
+                <a href="#products" class="nav-link">
+                    Products <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown">
+                    <div class="dropdown-header">Browse by Category</div>
+                    <a href="#common" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-star"></i></span>
+                        Common Nigerian Delicacies
+                    </a>
+                    <a href="#igbo" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-leaf"></i></span>
+                        Igbo Delicacies
+                    </a>
+                    <a href="#yoruba" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-pepper-hot"></i></span>
+                        Yoruba Delicacies
+                    </a>
+                    <a href="#hausa" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-drumstick-bite"></i></span>
+                        Hausa Delicacies
+                    </a>
+                    <a href="#calabar" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-fish"></i></span>
+                        Calabar Delicacies
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#all" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-th-large"></i></span>
+                        View All Products
+                    </a>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a href="#services" class="nav-link">
+                    Services <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-motorcycle"></i></span>
+                        Home Delivery
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-building"></i></span>
+                        Corporate Catering
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-calendar-check"></i></span>
+                        Event Catering
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-clipboard-list"></i></span>
+                        Meal Subscriptions
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-pen-fancy"></i></span>
+                        Custom Orders
+                    </a>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a href="#customer-service" class="nav-link">
+                    Customer Service <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-truck"></i></span>
+                        Track Your Order
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-question-circle"></i></span>
+                        FAQs
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-undo"></i></span>
+                        Return Policy
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-comments"></i></span>
+                        Live Chat Support
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-life-ring"></i></span>
+                        Help Center
+                    </a>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a href="#contact" class="nav-link">
+                    Contact Us <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-phone"></i></span>
+                        +234 7062176527
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-envelope"></i></span>
+                        hello@mamaputonline.com
+                    </a>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-map-marker-alt"></i></span>
+                        Enugu, Nigeria
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" class="dropdown-item">
+                        <span class="category-icon"><i class="fas fa-paper-plane"></i></span>
+                        Send us a Message
+                    </a>
+                </div>
+            </li>
+        </ul>
+
+        <!-- PROMPT-3: SEARCH BOX (Right - Desktop) -->
+        <div class="search-container desktop-search">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search for egusi, jollof, abacha...">
+            </div>
+        </div>
+
+        <!-- Mobile Hamburger (replaces search on mobile) -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Search (appears below menu bar when hamburger clicked) -->
+    <div class="mobile-search" id="mobileSearch">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search for egusi, jollof, abacha...">
+        </div>
+    
+    </div>
+</header>
+    
+<!--=======================================
+              HERO SECTION
+ ======================================== -->
+
+<section class="hero-section">
+    <div class="hero-inner">
+
+        <div class="hero-image-side">
+            <div class="hero-image-wrapper">
+                <img src="images/mamaput hero8.png"
+                     alt="Nigerian female chef">
+                <div class="hero-steam"></div>
+            </div>
+        </div>
+
+        <div class="hero-text-side">
+
+            <div class="hero-promo-badge">
+                <i class="fas fa-fire"></i>
+                Hot & Fresh Daily
+            </div>
+
+            <div class="hero-headline">
+                <span class="lang-text" data-lang="en">Don't Miss Out!<br>
+                    <span style="color:#ffab00;">Authentic Nigerian</span> Meals Delivered
+                </span>
+
+                <span class="lang-text" data-lang="ig">E kwesighi ịtụfu ohere!<br>
+                    <span style="color:#ffab00;">Nri Naijiria</span> zuru oke
+                </span>
+
+                <span class="lang-text" data-lang="ha">Kada ku yi watsi da dama!<br>
+                    <span style="color:#ffab00;">Abincin Naijeriya</span> na gaskiya
+                </span>
+
+                <span class="lang-text" data-lang="yo">Má ṣe padà bọ̀ lẹ́yìn ìròyìn yìí!<br>
+                    <span style="color:#ffab00;">Oúnjẹ Nàìjíríà</span> tó dájú
+                </span>
+
+                <span class="lang-text" data-lang="pg">No miss am o!<br>
+                    <span style="color:#ffab00;">Original Naija</span> Chop dey come
+                </span>
+            </div>
+
+            <div class="hero-lang-dots">
+                <span class="lang-dot" data-lang="en"></span>
+                <span class="lang-dot" data-lang="ig"></span>
+                <span class="lang-dot" data-lang="ha"></span>
+                <span class="lang-dot" data-lang="yo"></span>
+                <span class="lang-dot" data-lang="pg"></span>
+            </div>
+
+            <p class="hero-subtext">
+                From the kitchen straight to your doorstep. Freshly cooked Nigerian meals delivered hot.
+            </p>
+
+            <a href="#products" class="hero-cta">
+                Order Now <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+</section>
+    
+    <!-- ============================================
+         MAIN SECTION —  SIDEBAR + PRODUCT ROWS
+         ============================================ -->
+    <main class="main-section">
+
+        <!-- PROMPT-5: SIDEBAR NAVIGATION (Left) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-list-ul"></i>
+                <h3>Categories</h3>
+            </div>
+            <ul class="sidebar-nav">
+                <li>
+                    <a href="#common" class="sidebar-link active">
+                        <span class="link-icon"><i class="fas fa-star"></i></span>
+                        <span class="link-text">Common Delicacies</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#igbo" class="sidebar-link">
+                        <span class="link-icon"><i class="fas fa-leaf"></i></span>
+                        <span class="link-text">Igbo Delicacies</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#yoruba" class="sidebar-link">
+                        <span class="link-icon"><i class="fas fa-pepper-hot"></i></span>
+                        <span class="link-text">Yoruba Delicacies</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#hausa" class="sidebar-link">
+                        <span class="link-icon"><i class="fas fa-drumstick-bite"></i></span>
+                        <span class="link-text">Hausa Delicacies</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#calabar" class="sidebar-link">
+                        <span class="link-icon"><i class="fas fa-fish"></i></span>
+                        <span class="link-text">Calabar Delicacies</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- PRODUCTS AREA (Right of Sidebar) -->
+        <div class="products-area">
+
+            <!-- Row: Common Nigerian Delicacies -->
+            <section id="common" class="product-row">
+                <div class="product-row-header">
+                    <i class="fas fa-star"></i>
+                    <h2>Common Nigerian Delicacies</h2>
+                </div>
+                <div class="product-grid">
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/zenaskitchen.com/28f9a6dcac17741e15793d6329c6ebe1655cc1d6.jpg" alt="Jollof Rice - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Jollof Rice</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,500</span>
+                                <span class="price-original">₦4,200</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-16%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/kikifoodies.com/ded38169d0b5a786f6c77ab924f0c293dbd92408.jpg" alt="Fried Rice - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Fried Rice</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,200</span>
+                                <span class="price-original">₦3,800</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/cdn.guardian.ng/dfe372c88540247d9739e24d59613fec0ceb35a8.jpg" alt="Fried Chicken - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Fried Chicken</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,500</span>
+                                <span class="price-original">₦3,000</span>
+                            </div>
+                            <span class="card-quantity">4 Pieces</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/cdn.foodaciously.com/379cd0d6c8e65e9a1010a2b9082d71d4c57f0c6b.jpg" alt="Porridge Yam - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Porridge Yam</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,800</span>
+                                <span class="price-original">₦3,300</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr0vejSDNlmVbn5WvA8F1_DVSPVCusSVeexkYX7TsdVL5_bLhAOaX8gf7U&s=10" alt="Peper Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Peper Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,200</span>
+                                <span class="price-original">₦2,600</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://lagosmums.com/wp-content/uploads/2021/05/new-moi-moi.png" alt="Moi-Moi - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Moi-Moi</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,500</span>
+                                <span class="price-original">₦1,800</span>
+                            </div>
+                            <span class="card-quantity">3 Wraps</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/allnigerianfoods.com/39ae967a0a0c5fe0e234eb28a178a58986b49d43.jpg" alt="Egusi Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Egusi Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,000</span>
+                                <span class="price-original">₦4,800</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-20%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="./images/fried-plantain.jpg" alt="Fried Plantain - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Fried Plantain</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,200</span>
+                                <span class="price-original">₦1,500</span>
+                            </div>
+                            <span class="card-quantity">5 Slices</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Yam_and_fried_egg.jpg" alt="Boiled Yam & Egg Sauce - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Boiled Yam & Egg Sauce</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,500</span>
+                                <span class="price-original">₦3,000</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-18%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj5Xe55BIyWgXxsE9Qz-j-2PnXxRg6_KnM4g&s" alt="Kpomo (Ponmo) - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Kpomo (Ponmo)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,800</span>
+                                <span class="price-original">₦2,200</span>
+                            </div>
+                            <span class="card-quantity">10 Pieces</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMXeZ1ESIpGHkgYLYIEN0SAEBIBUNr5uk5JA&s" alt="White Rice & Stew - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">White Rice & Stew</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,800</span>
+                                <span class="price-original">₦3,300</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://1.bp.blogspot.com/-xuN5_PlbMSw/VeU-Ik2_psI/AAAAAAAAIyU/zGPnvFkXG-g/s640/Boli%2Band%2Bfish%2Brecipe.jpg=400" alt="Boli (Roasted Plantain) - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Boli (Roasted Plantain)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,000</span>
+                                <span class="price-original">₦1,200</span>
+                            </div>
+                            <span class="card-quantity">2 Fingers</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://2.bp.blogspot.com/-SpEW1I3DrRE/VEGx9ikJDDI/AAAAAAAADrM/F06NLZlVugQ/s1600/Jollof%2BSpaghetti%2BNigerian%2BSpaghetti%2BJollof%2Bwith%2Bvegetables%2B2.jpg=400" alt="Spaghetti Jollof - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Spaghetti Jollof</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,500</span>
+                                <span class="price-original">₦3,000</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHM54U1X1N3rm_8dZrNAb3xlt9gg-68xtRFhaogF9tH2-W-FfXR9EMBgwy&s=10" alt="Yam and beans Porridge - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Yam and beans Porridge</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,800</span>
+                                <span class="price-original">₦3,300</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/eatwellabi.com/70d4c6b7111029c19d029a763b17adde9bea1621.jpg" alt="Beans Porridge - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Beans Porridge</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,200</span>
+                                <span class="price-original">₦2,600</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+            <!-- Row: Igbo Delicacies -->
+            <section id="igbo" class="product-row">
+                <div class="product-row-header">
+                    <i class="fas fa-leaf"></i>
+                    <h2>Igbo Delicacies</h2>
+                </div>
+                <div class="product-grid">
+                <div class="product-card">
+                    <span class="discount-badge">-20%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIGxO0smuOu4Awm-6oSfWMH3JxejiFtcYR_Tngq8X1Xu6iXd5vg4dB5L5H&s=10" alt="Okpa - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Okpa</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦800</span>
+                                <span class="price-original">₦1,000</span>
+                            </div>
+                            <span class="card-quantity">3 Wraps</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTL8PKGpknvJ34GRdpA9geUXc9Q7X3uf-vnQ&s=400" alt="Achicha - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Abacha (African Salad)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,500</span>
+                                <span class="price-original">₦4,200</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn6THoQDksAvdImfRFtvyGpiMl4WHIvky5qA&s" alt="Achicha - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Achicha</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,500</span>
+                                <span class="price-original">₦3,000</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-18%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://assets.unileversolutions.com/recipes-v2/159354.jpg" alt="Nkwobi - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Nkwobi</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,500</span>
+                                <span class="price-original">₦5,500</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://articles.connectnigeria.com/wp-content/uploads/2019/11/1780d364fb8f716bc2e9edecaec89208.jpg" alt="Ofe Achara - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ofe Achara </h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦5,000</span>
+                                <span class="price-original">₦6,000</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-16%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                     <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXMdqye1cdmWTU9UXGjMkbv4XGV42hOd_6YA&s=400" alt="Utazi Soup - MamaPutOnline" loading="lazy">
+                    </div>
+   
+                    <div class="card-body">
+                        <h4 class="card-name">Utazi Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,200</span>
+                                <span class="price-original">₦5,000</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://www.thepretendchef.com/wp-content/uploads/2021/12/13-Igbo-soups-2-3.jpg" alt="Oha (Ora) Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Oha (Ora) Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,800</span>
+                                <span class="price-original">₦5,800</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://i0.wp.com/sisijemimah.com/wp-content/uploads/2016/09/IMG_7848.jpg?resize=350%2C200&ssl=1" alt="Ofe Owerri - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ofe Owerri</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦5,000</span>
+                                <span class="price-original">₦6,000</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://i.ytimg.com/vi/YGj46db49f8/maxresdefault.jpg" alt="Okazi Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Okazi Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,500</span>
+                                <span class="price-original">₦5,400</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-16%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcX1agYPVqGuw4t_MidijURM4DHmavHfkU5Q&s" alt="Ofe Onugbu (Bitter Leaf) - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ofe Onugbu (Bitter Leaf)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,200</span>
+                                <span class="price-original">₦5,000</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+            <!-- Row: Yoruba Delicacies -->
+            <section id="yoruba" class="product-row">
+                <div class="product-row-header">
+                    <i class="fas fa-pepper-hot"></i>
+                    <h2>Yoruba Delicacies</h2>
+                </div>
+                <div class="product-grid">
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYTnqi_blWCa0fXCBVhzUsNQ0JWy40pcIqEQ&s" alt="Amala - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Amala</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,500</span>
+                                <span class="price-original">₦3,000</span>
+                            </div>
+                            <span class="card-quantity">3 Wraps</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/proveg.org/9bae867241de89c32862f43a3dbec55e36296e5c.jpg" alt="Ewedu Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ewedu Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,000</span>
+                                <span class="price-original">₦2,400</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://i.ytimg.com/vi/TuHOIUmnqv4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD1Z6wAaiZ8m6CTaZQfMzr2TZt_QA alt="Ayamase (Designer Stew) - MamaPutOnline loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ayamase (Designer Stew)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,500</span>
+                                <span class="price-original">₦4,200</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://cheflolaskitchen.com/wp-content/uploads/2025/07/Gbegiri-soup-1024x1024.jpg.webp" alt="Gbegiri Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Gbegiri Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,200</span>
+                                <span class="price-original">₦2,600</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUz8SqvIoEcFClOfPDPSpxBp5r3xwirkspjA&s" alt="Dodo Ikire - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Dodo Ikire</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,500</span>
+                                <span class="price-original">₦1,800</span>
+                            </div>
+                            <span class="card-quantity">5 Pieces</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://www.myactivekitchen.com/wp-content/uploads/2015/06/how-to-cook-nigerian-beef-stew-1-e1490037948148.jpg" alt="Buka Stew - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Buka Stew</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,000</span>
+                                <span class="price-original">₦3,600</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTobxt0YPI6JMcgFiP8jEk2Wr1wUXc6yNuslA&s" alt="Ikokore - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ikokore</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,800</span>
+                                <span class="price-original">₦3,300</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://www.myactivekitchen.com/wp-content/uploads/2025/01/adalu-ewa-alagbado-recipe-img-5.jpg" alt="Adalu (Beans & Corn) - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Adalu (Beans & Corn)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,200</span>
+                                <span class="price-original">₦2,600</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Okro_soup_with_beef_and_Seafoods.jpg" alt="Ila Alasepo (Okra Soup) - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ila Alasepo (Okra Soup)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,500</span>
+                                <span class="price-original">₦4,200</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://www.bellanaija.com/wp-content/uploads/2016/06/bellanaija-all-nigerian-recipes-obe-ata-din-din.jpg" alt="Obe Ata - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Obe Ata</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,800</span>
+                                <span class="price-original">₦3,300</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+            <!-- Row: Hausa Delicacies -->
+            <section id="hausa" class="product-row">
+                <div class="product-row-header">
+                    <i class="fas fa-drumstick-bite"></i>
+                    <h2>Hausa Delicacies</h2>
+                </div>
+                <div class="product-grid">
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://pbs.twimg.com/media/Eq5XLsOWMAI28fC.jpg" alt="Tuwo Dawa - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Tuwo Dawa</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,000</span>
+                                <span class="price-original">₦2,400</span>
+                            </div>
+                            <span class="card-quantity">3 Wraps</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-18%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Hausa_Food_Dan_wake_01.jpg/960px-Hausa_Food_Dan_wake_01.jpg" alt="Danwake - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Danwake</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,800</span>
+                                <span class="price-original">₦2,200</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://cheflolaskitchen.com/wp-content/uploads/2025/07/African-Masa.jpg" alt="Masa - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Masa</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,500</span>
+                                <span class="price-original">₦1,800</span>
+                            </div>
+                            <span class="card-quantity">5 Pieces</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Tuwo_Shinkafa_with_garden_egg_Soup.jpg" alt="Tuwo Shinkafa - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Tuwo Shinkafa</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,000</span>
+                                <span class="price-original">₦2,400</span>
+                            </div>
+                            <span class="card-quantity">3 Wraps</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyv519CkB981y6Bdpaxzt89tCcxC8ZDt3uoLhOPxpoKegCADGGkkEfbE34cAz0C6V8d09qQiKRmwf01VbSCcPQbgkPyTLyzv0RFkIEUgKgyYlzG247oxA9JCR6iACRvYYn04r50CINUSfZ/s1600/dambuA.jpg" alt="Dambu Nama - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Dambu Nama</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,500</span>
+                                <span class="price-original">₦4,200</span>
+                            </div>
+                            <span class="card-quantity">1 Pack</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-20%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9gDva-Yk0LI97S0-TlVcr27i_ocL1po74gw&s" alt="Waina - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Waina</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,200</span>
+                                <span class="price-original">₦1,500</span>
+                            </div>
+                            <span class="card-quantity">5 Pieces</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4S-pPK5iKQdGiKX5jX1kzF821PrDxjvBFmnahNQCO0DE_IHTU2PBWxVd0&s=10" alt="Miyan Kubewa - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Miyan Kubewa</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦3,000</span>
+                                <span class="price-original">₦3,600</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=400" alt="Tuwo Masara - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Tuwo Masara</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,000</span>
+                                <span class="price-original">₦2,400</span>
+                            </div>
+                            <span class="card-quantity">3 Wraps</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://media.istockphoto.com/id/2182713829/photo/nigerian-beef-suya-steak-served-at-a-party.webp?a=1&b=1&s=612x612&w=0&k=20&c=h_cPDQaG20hs0CZe1upzFpIMoHwXji97TwjRxojCKT8=" alt="Suya - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Suya</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦2,500</span>
+                                <span class="price-original">₦3,000</span>
+                            </div>
+                            <span class="card-quantity">10 Sticks</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY_77XSmkLj46cUOid5xqaxtzBiOWKC14zhoALUpSq5YXFn-mmk-y2Xlw&s=10" alt="Kosai - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Kosai</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦1,000</span>
+                                <span class="price-original">₦1,200</span>
+                            </div>
+                            <span class="card-quantity">5 Pieces</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+            <!-- Row: Calabar Delicacies -->
+            <section id="calabar" class="product-row">
+                <div class="product-row-header">
+                    <i class="fas fa-fish"></i>
+                    <h2>Calabar Delicacies</h2>
+                </div>
+                <div class="product-grid">
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=400" alt="Afang Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Afang Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦5,000</span>
+                                <span class="price-original">₦6,000</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-15%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSinGCcqe4r7J1oQ2na9p6p_DNhlkd-glVqUWLRIuM4DU4b4VcitQK4lZQ&s=10" alt="Periwinkle Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Periwinkle Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦5,500</span>
+                                <span class="price-original">₦6,500</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-16%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/allnigerianfoods.com/2f08b6bb8b7ef81498071eb4eeebee60b6479443.jpg" alt="Edikang Ikong Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Edikang Ikong Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦5,200</span>
+                                <span class="price-original">₦6,200</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3mDK0W3TxL1N_ySHhFV3JHkdIM9AEQPcWjThX6G9pwpSP0hZPJPqCPX9a&s=10" alt="Ekpang Nkukwo - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Ekpang Nkukwo</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,500</span>
+                                <span class="price-original">₦5,400</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://kimi-web-img.moonshot.cn/img/cheflolaskitchen.com/c5a93c627a44bac34e10d013c77e17fd6aa468cb.webp" alt="Seafood Okra Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Seafood Okra Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦5,800</span>
+                                <span class="price-original">₦7,000</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://i0.wp.com/www.1qfoodplatter.com/wp-content/uploads/2015/11/editan-soup-with-garri.jpg?ssl=1" alt="Editan Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Editan Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,000</span>
+                                <span class="price-original">₦4,800</span>
+                            </div>
+                            <span class="card-quantity">1 Plate</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://bigmamaspices.ng/wp-content/uploads/2023/09/How-To-Prepare-A-Delicious-Afia-Efere-Soup.jpeg" alt="Afia Efere (White Soup) - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Afia Efere (White Soup)</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦5,000</span>
+                                <span class="price-original">₦6,000</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://www.allnigerianrecipes.com/wp-content/uploads/2019/04/abak-atama-soup.jpg" alt="Atama Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Atama Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,800</span>
+                                <span class="price-original">₦5,800</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://i.pinimg.com/736x/49/51/0b/49510b512116d6560beaab22b9a34766.jpg" alt="Banga Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Banga Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦4,500</span>
+                                <span class="price-original">₦5,400</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">-17%</span>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    <div class="card-image">
+                        <img src="https://allnigerianfoods.com/wp-content/uploads/snail-soup-recipe.jpg" alt="Snail Soup - MamaPutOnline" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-name">Snail Soup</h4>
+                        <div class="card-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="card-meta">
+                            <div class="card-price">
+                                <span class="price-current">₦6,000</span>
+                                <span class="price-original">₦7,200</span>
+                            </div>
+                            <span class="card-quantity">1 Bowl</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+        <!-- ==========================================
+                    WHY CHOOSE US
+        ========================================== -->
+
+<section class="why-us">
+
+    <div class="section-title">
+        <h2>Why Choose MamaPutOnline?</h2>
+        <p>Fresh meals. Fast delivery. Authentic Nigerian taste.</p>
+    </div>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <div class="why-icon">
+                <i class="fas fa-utensils"></i>
+            </div>
+
+            <h3>Freshly Cooked</h3>
+
+            <p>
+                Every meal is prepared daily using fresh ingredients
+                to give you the authentic homemade Nigerian taste.
+            </p>
+        </div>
+
+
+        <div class="why-card">
+            <div class="why-icon">
+                <i class="fas fa-motorcycle"></i>
+            </div>
+
+            <h3>Fast Delivery</h3>
+
+            <p>
+                We deliver hot meals to your doorstep quickly and
+                safely across your city.
+            </p>
+        </div>
+
+
+        <div class="why-card">
+            <div class="why-icon">
+                <i class="fas fa-shield-heart"></i>
+            </div>
+
+            <h3>Clean & Hygienic</h3>
+
+            <p>
+                Our kitchen follows strict hygiene practices to ensure
+                every meal is healthy and safe.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <div class="why-icon">
+                <i class="fas fa-bowl-food"></i>
+            </div>
+            <h3>Authentic Nigerian Delicacies</h3>
+            <p>
+            Explore a wide selection of Nigerian cuisine, from popular everyday
+            favourites to traditional delicacies from different ethnic groups.
+            Whether you're craving <strong>Igbo</strong>, <strong>Yoruba</strong>,
+            <strong>Hausa</strong>, or <strong>Calabar</strong> dishes,
+            MamaPutOnline has something delicious waiting for you.
+            </p>
+        </div>
+
+        
+        <div class="why-card">
+            <div class="why-icon">
+                <i class="fas fa-wallet"></i>
+            </div>
+
+            <h3>Affordable Prices</h3>
+
+            <p>
+                Enjoy delicious Nigerian meals at pocket-friendly prices
+                without compromising quality.
+            </p>
+        </div>
+
+
+        <div class="why-card">
+            <div class="why-icon">
+                <i class="fas fa-users"></i>
+            </div>
+
+            <h3>Trusted by Customers</h3>
+
+            <p>
+                Thousands of happy customers continue to choose
+                MamaPutOnline every day.
+            </p>
+        </div>
+
+
+        <div class="why-card">
+            <div class="why-icon">
+                <i class="fas fa-headset"></i>
+            </div>
+
+            <h3>24/7 Support</h3>
+
+            <p>
+                Our customer support team is always available to
+                assist you whenever you need help.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+ <!-- ==========================================
+            TESTIMONIAL SECTION
+========================================== -->
+
+<section class="testimonials">
+
+    <div class="section-title">
+        <h2>What Our Customers Say</h2>
+        <p>Thousands of Nigerians trust MamaPutOnline for delicious homemade meals.</p>
+    </div>
+
+    <div class="testimonial-container">
+
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+
+            <div class="customer-image">
+                <img src="./images/Gift Edeh.jpg" alt="Customer">
+            </div>
+
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+
+            <p>
+                "The Jollof Rice and Chicken tasted exactly like what my mum cooks.
+                Delivery was super fast and the food arrived hot."
+            </p>
+
+            <h4>Gift Edeh</h4>
+            <span>Enugu</span>
+
+        </div>
+
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+
+            <div class="customer-image">
+                <img src="./images/Sam Eno.png" alt="Customer">
+            </div>
+
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+
+            <p>
+                "Their Afang Soup is simply amazing. Affordable prices,
+                excellent customer service and clean packaging."
+            </p>
+
+            <h4>Samuel Eno</h4>
+            <span>Lagos</span>
+
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+
+            <div class="customer-image">
+                <img src="./images/Amina Bello.png" alt="Customer">
+            </div>
+
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div>
+
+            <p>
+                "Ordering is very easy and the meals are always fresh.
+                MamaPutOnline has become my favourite food delivery platform."
+            </p>
+
+            <h4>Amina Bello</h4>
+            <span>Abuja</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ============================================
+         CLEAN FOOTER: Company Name + Copyright + Social Links
+         Column on mobile, Row from 768px
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <!-- Company Name + Logo -->
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <span class="footer-name">Mama<span class="put">Put</span>Online</span>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copyright">
+                &copy; MamaPutOnline 2026. All rights reserved.
+            </div>
+
+            <!-- Social Media Links -->
+            <div class="footer-social">
+                <a href="#" class="social-link" data-social="facebook" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" data-social="twitter" aria-label="Twitter">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="#" class="social-link" data-social="instagram" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" data-social="whatsapp" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" class="social-link" data-social="youtube" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="social-link" data-social="tiktok" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
