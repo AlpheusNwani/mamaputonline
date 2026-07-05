@@ -4,9 +4,9 @@ MamaPutOnline is a responsive landing page that promotes authentic Nigerian cook
 
 The website showcases popular Nigerian dishes, catering services, home delivery options, and customer support in a modern, user-friendly interface.
 
----
 
-## Project Overview
+
+# Project Overview
 
 The project was developed as a Front-End Web Development project using HTML5, CSS3, and JavaScript.
 
@@ -49,20 +49,15 @@ The website focuses on creating an attractive online presence for a Nigerian foo
 
 ## Folder Structure
 
-```
-MamaPutOnline/
-│
+MAMAPUTONLINE/
+├── docs/
+│   ├── dewey-classification.txt
+│   └── prompt.txt
+├── images/
 ├── index.html
 ├── styles.css
 ├── script.js
-├── README.md
-│
-└── images/
-    ├── mamaput hero8.png
-    ├── product images
-    └── other assets
-```
-
+└── README.md
 ---
 
 ## Responsive Design
@@ -120,11 +115,6 @@ The project incorporates:
 
 **Name:** Alpheus Nwani
 
-Circle Leader
-
-Tech Academy Front-End Development Project
-
----
 
 ## License
 
